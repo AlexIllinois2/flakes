@@ -40,6 +40,7 @@
         qoder = pkgs.callPackage ./pkgs/qoder { };
         trae-cn = pkgs.callPackage ./pkgs/trae-cn { };
         workbuddy = pkgs.callPackage ./pkgs/workbuddy { };
+        uu-remote = pkgs.callPackage ./pkgs/uu-remote { };
         default = self.packages.${system}.workbuddy;
       };
     };
